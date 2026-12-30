@@ -13,7 +13,8 @@ N◯KのEEWを再現できるソフト
 
 ## 震央地名について
 - [地震情報で用いる震央地名（日本全体図）](https://www.jma.go.jp/jma/kishou/know/jishin/joho/region/index.html)
-- [震央地名](https://ja.wikipedia.org/wiki/震央地名) 名称は 緊急地震速報(警報)から参考になれます。
+- [震央地名](https://ja.wikipedia.org/wiki/震央地名)
+    - 名称は 緊急地震速報(警報)から参考になれます。
 - [緊急地震速報や震度情報で用いる区域の名称（令和６年１月11日現在）](https://www.jma.go.jp/jma/kishou/know/jishin/joho/shindo-name.html)
     - 「緊急地震速報で用いる府県予報区の名称」を参考にしてください。
     - 奄美群島は、ここでは「奄美(群島)」と入力してください。表示されるときは自動で変換されます。
